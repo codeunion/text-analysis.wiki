@@ -86,7 +86,9 @@ If you're feeling adventerous, look at the Ruby documentation for [File](http://
 
 We don't want to edit our Ruby code every time we need to change the file from which we're reading data.  Let's change it so that the user running the program can pass in the name of the file from which to read.  We'll do this using <dfn>command-line arguments</dfn>.
 
-This iteration marks v1.0 of our program!  As it stands, our program, although limited, it self-contained enough that you could give it to another person and they could use it as you intended without having to know how to edit Ruby code.  Congrats!
+This iteration marks v1.0 of our program.  As it stands, our program — although limited — is self-contained enough that you could give it to another person and they could use it as you intended without having to know how to edit Ruby code.
+
+🎉 Congrats! 🎉
 
 ### Command-Line Arguments
 Consider the following command run from the Terminal:
