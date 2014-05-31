@@ -34,10 +34,14 @@ If you can believe it, the program above that downloads text from a URL, compute
 1. Once I have the data (from a file or a URL), how do I go about calculating the relevant statistics?
 1. Once I've calculated the relevant statistics, how do I display them in a user-friendly way?
 
+These questions run the gamut from nitty-gritty Ruby to user experience, while also starting us down the path of becoming comfortable with how the web works.
+
 ### Some Practical Scenarios
 
-These questions run the gamut from nitty-gritty Ruby to user experience, while also starting us down the path of becoming comfortable with how the web works.  From a purely practical perspective, think of any time you've wanted to get data off some website for your own purposes.  This project can serve as a springboard for you to answer your own questions.
+To start, think of any time you've wanted to get data off some website for your own purposes. Or, perhaps a time when you could get the data from someone, but not in a format that was useful for you and you sat around twiddling your thumbs until they prioritized your problem.  This project can serve as a springboard for you to build software to do all those things for yourself.
 
 On the user experience side, we're forced to think about how to display the results of our analysis.  If we were building a standalone webpage, we might want to produce beautiful charts and graphs.  What should those charts be and why?  What questions are we trying to answer?
 
 If we were working with a marketing or operations team, we might want to produce a spreadsheet for further analysis.  What should that spreadsheet contain and why?  How much raw data and how much of our analysis should it contain?
+
+If we were building this to be used by other people in real-time, the overall time it took to *compute* the statistics would suddenly become part of the user experience.  Who wants to wait around while the computer crunches numbers?
