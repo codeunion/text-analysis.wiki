@@ -17,6 +17,8 @@ Here's a screenshot of a program that downloads the [*entire* text of Moby Dick]
 
 <a href="http://f.cl.ly/items/0T0X1t1s2F3F2u0r1C2x/moby-dick-screenshot.png" target="_blank" title="Letter frequencies in Moby Dick"><img src="http://f.cl.ly/items/0T0X1t1s2F3F2u0r1C2x/moby-dick-screenshot.png" alt="Letter frequencies in Moby Dick"></a>
 
+It turns out that the letter "t" makes up 9.25% of all the letters in Moby Dick. <a href="https://www.youtube.com/watch?v=v3rhQc666Sg" title="The more you know!" target="_blank">The more you know!</a>
+
 ## Why are we doing this?
 
 If you can believe it, the program above that downloads text from a URL, computes the letter frequencies, and displays a histogram is less than **50 lines of Ruby**.  Think about the questions you'd need to be able to answer in order to make it work, though:
