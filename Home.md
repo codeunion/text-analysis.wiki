@@ -26,6 +26,7 @@ If you can believe it, the program above that downloads text from a URL, compute
 1. How do I open and read data contained in file on my computer?
 1. How do I download and read data on the web?
 1. How to I pass in an arbitrary URL to my Ruby program?  That is, how do I make something like this work?
+
     ```shell
     # This downloads and analyzes the text file at the supplied URL
     ruby textalyze.rb http://some-website.com/books/moby-dick.txt
