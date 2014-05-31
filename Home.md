@@ -15,8 +15,7 @@ We'll also work towards adding the ability to...
 
 Here's a screenshot of a program that downloads the [*entire* text of Moby Dick](http://www.gutenberg.org/cache/epub/2701/pg2701.txt) from [Project Gutenberg](http://www.gutenberg.org/wiki/Main_Page) and prints out a [histogram](http://en.wikipedia.org/wiki/Histogram) of the letter frequencies.
 
-
-[![Letter frequencies in Moby Dick](http://f.cl.ly/items/0T0X1t1s2F3F2u0r1C2x/moby-dick-screenshot.png)](http://f.cl.ly/items/0T0X1t1s2F3F2u0r1C2x/moby-dick-screenshot.png)
+<a href="http://f.cl.ly/items/0T0X1t1s2F3F2u0r1C2x/moby-dick-screenshot.png" target="_blank" title="Letter frequencies in Moby Dick"><img src="http://f.cl.ly/items/0T0X1t1s2F3F2u0r1C2x/moby-dick-screenshot.png" alt="Letter frequencies in Moby Dick"></a>
 
 ## Why are we doing this?
 
