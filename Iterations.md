@@ -30,7 +30,7 @@ The counts for ["a", "a", "a", "b", "b", "c"] are...
 a   3
 b   2
 c   1
-user@host text-analysis $ 
+user@host text-analysis $
 ```
 
 ## [v0.2] String to Characters
@@ -90,6 +90,9 @@ Likewise, we probably don't care about punctuation, although this is harder to d
 The base repository contains a directory called `sample_data` that contains a handful of text files.  Hard-code the name of one of these files into your program and read the contents of that file into a string.  Pass that string into your current program, so that it now prints out the letter-count statistics for that specific file instead of the hard-coded strings you had in the previous iteration.
 
 To read the contents of a file into a string, use [File.read](http://stackoverflow.com/a/7157218).
+
+**Note**: Look at the `examples/file_read.rb` to see an example of `File.read` in action.
+
 
 If you're feeling adventerous, look at the Ruby documentation for [File](http://www.ruby-doc.org/core-2.1.2/File.html) and [IO.read](http://www.ruby-doc.org/core-2.1.2/IO.html#method-c-read).  The `IO` class is a more abstract class encompassing all kinds of input/output, including reading/writing from network connections.  This is where the general `read` method is defined, however.  Don't worry if the documentation is overwhelming or doesn't make sense — reading technical documentation is a skill in its own right and like any skill, one starts improving by becoming comfortable with what it looks like.
 
