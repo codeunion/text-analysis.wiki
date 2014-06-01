@@ -64,7 +64,7 @@ In our case, we've designed our program such that it treats upper-case letters a
 
 ```ruby
 {'a' => 20, 'A' => 5}
-``
+```
 
 but we'd probably rather it just contain
 
