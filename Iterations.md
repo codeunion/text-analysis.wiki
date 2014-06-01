@@ -30,7 +30,7 @@ The counts for ["a", "a", "a", "b", "b", "c"] are...
 a   3
 b   2
 c   1
-user@host text-analysis $
+user@host text-analysis $ 
 ```
 
 ## [v0.2] String to Characters
