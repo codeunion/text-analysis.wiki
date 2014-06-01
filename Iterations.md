@@ -24,7 +24,7 @@ That is, if the input has 100 entries and 20 of the are letter "a" then then res
 
 "Sensible" is up to you to define, but here's a suggested format, pretending we hard-coded the input as `["a", "a", "a", "b", "b", "c"]`.
 
-```bash
+```text
 user@host text-analysis $ ruby textalyzer.rb
 The counts for ["a", "a", "a", "b", "b", "c"] are...
 a   3
