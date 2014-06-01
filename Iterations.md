@@ -1,6 +1,6 @@
 # Iterations
 
-This project is structured as a sequence of iterations, each of which builds on previous iterations.  We do *not* expect students to complete each and every iteration.  Rather, they serve four important roles:
+This project is structured as a sequence of iterations, each of which builds on previous iterations.  We do *not* expect students to complete each and every iteration.  Rather, they serve three important roles:
 
 1. Models for good engineering and product management, i.e., what do we build, in what order, and why?
 1. Natural checkpoints to ask for a code review or other feedback
