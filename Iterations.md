@@ -88,7 +88,7 @@ We don't want to edit our Ruby code every time we need to change the file from w
 
 This iteration marks v1.0 of our program.  As it stands, our program — although limited — is self-contained enough that you could give it to another person and they could use it as you intended without having to know how to edit Ruby code.
 
-<img src="https://abs.twimg.com/emoji/v1/72x72/1f389.png" style="height: 1em;width: 1em" height="1em" width="1em">  Congrats! <img src="https://abs.twimg.com/emoji/v1/72x72/1f389.png" style="height: 1em;width: 1em" height="1em" width="1em">
+<img src="https://abs.twimg.com/emoji/v1/72x72/1f389.png" height="15px" width="15px">  Congrats! <img src="https://abs.twimg.com/emoji/v1/72x72/1f389.png" height="15px" width="15px">
 
 ### Command-Line Arguments
 Consider the following command run from the Terminal:
