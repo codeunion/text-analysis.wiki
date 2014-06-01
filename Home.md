@@ -19,7 +19,11 @@ Here's a screenshot of a program that downloads the [*entire* text of Moby Dick]
 
 It turns out that the letter "t" makes up 9.25% of all the letters in Moby Dick. <a href="https://www.youtube.com/watch?v=v3rhQc666Sg" title="The more you know!" target="_blank">The more you know!</a>
 
-## Why are we doing this?
+## Getting Started
+
+Look at the [Iterations page](https://github.com/codeunion/text-analysis/wiki/Iterations) to see how to get started.
+
+## Why Are We Doing This?
 
 If you can believe it, the program above that downloads text from a URL, computes the letter frequencies, and displays a histogram is less than **50 lines of Ruby**.  Think about the questions you'd need to be able to answer in order to make it work, though:
 
