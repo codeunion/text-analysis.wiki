@@ -14,13 +14,23 @@ Indeed, even if you know your code is unpolished or incomplete, you may as well 
 
 ## [v0.1] Basic Count Statistics
 
-Using hard-coded examples, write a method that takes an `Array` containing arbitrary and possibly duplicated entries as input and returns a `Hash` containing entry/count pairs.  Print out those pairs in a sensible way.
+Using hard-coded examples, write a method that takes an `Array` containing arbitrary and possibly duplicated items as input and returns a `Hash` containing item/count pairs.  Print out those pairs in a sensible way.
 
 That is, if the input has 100 entries and 20 of the are letter "a" then then resultant `Hash` should have
 
 ```ruby
 {'a' => 20}
 ```
+
+"Sensible" is up to you to define, but here's a suggested format, pretending we hard-coded the input as `["a", "a", "a", "b", "b", "c"]`.
+
+```bash
+user@host text-analysis $ ruby textalyzer.rb
+The counts for ["a", "a", "a", "b", "b", "c"] are...
+a   3
+b   2
+c   1
+user@host text-analysis $
 
 ## [v0.2] String to Characters
 
@@ -103,13 +113,11 @@ ruby some-program.rb first_argument second_argument banana
 
 The <dfn>command-line arguments</dfn> are `first_argument`, `second_argument`, and `banana`, with a space denoting the separation between each argument.  `first_argument` is the *first* command-line argument and `banana` is the *third* command-line argument.
 
-Inside every Ruby program, we have available to us an array named `ARGV`, which is an array of these command-line arguments.
-
-[Example of code using arguments here]
+Look at `examples/args.rb` in the original repository for a demonstration of how command-line arguments work.
 
 ## [v1.1] Basic Frequency Statistics
 
-Using hard-coded examples, write a method that takes an `Array` containing arbitrary and possibly duplicated entries as input and returns a `Hash` containing entry/frequency pairs. Print out those pairs in a sensible way.
+Using hard-coded examples, write a method that takes an `Array` containing arbitrary and possibly duplicated entries as input and returns a `Hash` containing item/frequency pairs. Print out those pairs in a sensible way.
 
 That is, if the input has 100 entries and 20 of the are letter "a" then then resultant `Hash` should have
 
@@ -124,4 +132,4 @@ This is a "stretch approach," which means it's absolutely *not* necessary for yo
 
 ## [v1.2] Pretty Histograms
 
-Print out a histogram of letter frequencies, a la the original screenshot.
+Print out a histogram of letter frequencies, a la the original screenshot.  **Hint:** You can use the frequency for each item as a way to scale the length of the histogram.
