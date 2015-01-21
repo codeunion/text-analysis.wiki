@@ -91,9 +91,9 @@ The base repository contains a directory called `sample_data` that contains a ha
 
 To read the contents of a file into a string, use [File.read](http://stackoverflow.com/a/7157218).
 
-**Note**: Look at the [examples/file_read.rb](https://github.com/codeunion/weekly-katas/blob/master/examples/file_read.rb) file in the weekly-katas repository to see an example of `File.read` in action.
+**Note**: Look at the [examples/file_read.rb](https://github.com/codeunion/ruby-examples/blob/master/examples/file_read.rb) file in the [ruby-examples](https://github.com/codeunion/ruby-examples/) repository to see an example of `File.read` in action.
 
-If you're feeling adventerous, look at the Ruby documentation for [File](http://www.ruby-doc.org/core-2.1.2/File.html) and [IO.read](http://www.ruby-doc.org/core-2.1.2/IO.html#method-c-read).  The `IO` class is a more abstract class encompassing all kinds of input/output, including reading/writing from network connections.  This is where the general `read` method is defined, however.  Don't worry if the documentation is overwhelming or doesn't make sense — reading technical documentation is a skill in its own right and like any skill, one starts improving by becoming comfortable with what it looks like.
+If you're feeling adventurous, look at the Ruby documentation for [File](http://www.ruby-doc.org/core-2.1.2/File.html) and [IO.read](http://www.ruby-doc.org/core-2.1.2/IO.html#method-c-read).  The `IO` class is a more abstract class encompassing all kinds of input/output, including reading/writing from network connections.  This is where the general `read` method is defined, however.  Don't worry if the documentation is overwhelming or doesn't make sense — reading technical documentation is a skill in its own right and like any skill, one starts improving by becoming comfortable with what it looks like.
 
 ## [v1.0] Reading From a User-Supplied File
 
@@ -116,7 +116,7 @@ ruby some-program.rb first_argument second_argument banana
 
 The <dfn>command-line arguments</dfn> are `first_argument`, `second_argument`, and `banana`, with a space denoting the separation between each argument.  `first_argument` is the *first* command-line argument and `banana` is the *third* command-line argument.
 
-Look at the [examples/args.rb](https://github.com/codeunion/weekly-katas/blob/master/examples/args.rb) file in the weekly-katas repository for a demonstration of how command-line arguments work.
+Look at the [examples/args.rb](https://github.com/codeunion/ruby-examples/blob/master/examples/args.rb) file in the [ruby-examples](https://github.com/codeunion/ruby-examples/) repository for a demonstration of how command-line arguments work.
 
 ## [v1.1] Basic Frequency Statistics
 
